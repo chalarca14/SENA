@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <h1>💰 Control de Gastos</h1>
+
+    <div class="form-container">
+        <h2>Agregar Gasto</h2>
+        <input type="number" id="amount" placeholder="Ingresa el monto" step="0.01" min="0">
+        <button onclick="addExpense()">Agregar</button>
+    </div>
+
+    <div class="stats">
+        <h2>Estadísticas</h2>
+        <div class="stat-item">
+            <span class="stat-label">Promedio:</span>
+            <span class="stat-value" id="average">$0</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Máximo:</span>
+            <span class="stat-value" id="max">$0</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Mínimo:</span>
+            <span class="stat-value" id="min">$0</span>
+        </div>
+    </div>
+
+    <div class="list-container">
+        <h2>Lista de Gastos</h2>
+        <div id="expenseList">
+            <div class="empty">No hay gastos registrados</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
